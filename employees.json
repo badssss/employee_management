@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Reyes",
+    "department": "Engineering",
+    "position": "Software Engineer",
+    "salary": 75000,
+    "email": "alice.reyes@company.com"
+  },
+  {
+    "id": 2,
+    "name": "Bob Santos",
+    "department": "HR",
+    "position": "HR Manager",
+    "salary": 65000,
+    "email": "bob.santos@company.com"
+  },
+  {
+    "id": 3,
+    "name": "Clara Dela Cruz",
+    "department": "Finance",
+    "position": "Accountant",
+    "salary": 60000,
+    "email": "clara.delacruz@company.com"
+  }
+]
